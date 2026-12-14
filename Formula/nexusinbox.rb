@@ -1,28 +1,28 @@
 class Nexusinbox < Formula
   desc "Connect this computer to a NexusInbox agent"
   homepage "https://github.com/nexusinbox/nexusinbox"
-  version "0.9.11"
+  version "0.9.12"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/nexusinbox/nexusinbox/releases/download/v0.9.11/nexusinbox-0.9.11-aarch64-apple-darwin.tar.gz"
-      sha256 "0a8d3d128f0a85d665fd778ad8f1a5d9970af20105291d462136f0c2a9e92915"
+      url "https://github.com/nexusinbox/nexusinbox/releases/download/v0.9.12/nexusinbox-0.9.12-aarch64-apple-darwin.tar.gz"
+      sha256 "b96346ad1b6a36e00365d8b1e8d20c05960a765b96e933d105ce417939bb837c"
     end
     on_intel do
-      url "https://github.com/nexusinbox/nexusinbox/releases/download/v0.9.11/nexusinbox-0.9.11-x86_64-apple-darwin.tar.gz"
-      sha256 "14b0a82532b2d1003d62f87bbb82bb5e7ac1ed6fa10255a5cd0f3b498005c0a4"
+      url "https://github.com/nexusinbox/nexusinbox/releases/download/v0.9.12/nexusinbox-0.9.12-x86_64-apple-darwin.tar.gz"
+      sha256 "9fc353fac630813ac7b959712832bfd2c3b92d5ffeb6d7104e5b1caf38f21b4e"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/nexusinbox/nexusinbox/releases/download/v0.9.11/nexusinbox-0.9.11-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "a55d6eef101d54c46e4f321cd7748d7da4ef773491a431e30cd86c76fa7503b1"
+      url "https://github.com/nexusinbox/nexusinbox/releases/download/v0.9.12/nexusinbox-0.9.12-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "d6bb93f114114563e02d7d1719261762cffa07fd94e2c2e71324cd8f0c686d6e"
     end
     on_intel do
-      url "https://github.com/nexusinbox/nexusinbox/releases/download/v0.9.11/nexusinbox-0.9.11-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "f7d05c08a506c29d0e3861ff62077c3bf7924e5631ab69d80a5b41d16a1f55be"
+      url "https://github.com/nexusinbox/nexusinbox/releases/download/v0.9.12/nexusinbox-0.9.12-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "dfc34a5fc8c7bdf0999dcf082c2a36fe8f5015eb4871398fc66f984be0105f9c"
     end
   end
 
