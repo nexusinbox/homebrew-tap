@@ -1,28 +1,28 @@
 class Nexusinbox < Formula
   desc "Connect this computer to a NexusInbox agent"
   homepage "https://github.com/nexusinbox/nexusinbox"
-  version "0.9.14"
+  version "0.9.15"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/nexusinbox/nexusinbox/releases/download/v0.9.14/nexusinbox-0.9.14-aarch64-apple-darwin.tar.gz"
-      sha256 "8adb09faf0efa6f6a40174a7fc68c205f20593f6affeb70e4d467cd169036581"
+      url "https://github.com/nexusinbox/nexusinbox/releases/download/v0.9.15/nexusinbox-0.9.15-aarch64-apple-darwin.tar.gz"
+      sha256 "e93a984ad34d887b9b0b3460bef3863e57a0bc3b5c1db1f52d4594fa051c9864"
     end
     on_intel do
-      url "https://github.com/nexusinbox/nexusinbox/releases/download/v0.9.14/nexusinbox-0.9.14-x86_64-apple-darwin.tar.gz"
-      sha256 "741f8f888ba6a2ca1976f99d60fc4e042cf20195b8d2f325c75e19ee6cd93658"
+      url "https://github.com/nexusinbox/nexusinbox/releases/download/v0.9.15/nexusinbox-0.9.15-x86_64-apple-darwin.tar.gz"
+      sha256 "d2bc28aab4986df8f0fb5b4ba06587489664050bccb4d4bef512723e1453c885"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/nexusinbox/nexusinbox/releases/download/v0.9.14/nexusinbox-0.9.14-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "98ca54ad8e84269726bfdbd73a36f2cfcadcc96f6e65a819c3de7828f1876b95"
+      url "https://github.com/nexusinbox/nexusinbox/releases/download/v0.9.15/nexusinbox-0.9.15-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "75f07abc60e8f3ccba07c5f906c27830993c62b8d77e6c74d241ce30d3f0a53d"
     end
     on_intel do
-      url "https://github.com/nexusinbox/nexusinbox/releases/download/v0.9.14/nexusinbox-0.9.14-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "62b69c9ee694abdd4a4355b7d2040521d1767f5c78a2199d7fde78e67ba7c574"
+      url "https://github.com/nexusinbox/nexusinbox/releases/download/v0.9.15/nexusinbox-0.9.15-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "494f48032ad862e73712370120b3ae04d9a4bf3ad2644b7a3a0776c939f7464c"
     end
   end
 
